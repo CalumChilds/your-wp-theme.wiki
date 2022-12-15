@@ -2,4 +2,16 @@ Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how t
 
 ## Installation of local environment
 
+
 ## The basics of WordPress themes
+WordPress themes are built in PHP.
+
+## CSS
+At the top of the `style.css` file, you'll see a comment that looks like this:
+
+```
+Blah
+``` 
+
+
+## Customisation
