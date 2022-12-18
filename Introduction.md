@@ -32,6 +32,6 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code.
 
 ## Extension 1: Add A Sidebar
-## Extension 2: Create A Sidebar
-## Extension 3: Create A Sidebar
+## Extension 2: Create A Static Front Page
+## Extension 3: Install some plugins
 
