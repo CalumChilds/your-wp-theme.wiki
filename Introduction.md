@@ -12,7 +12,7 @@ To make a WordPress theme, you *must* have two files: `index.php` and `style.css
 At the top of the theme's `style.css` file, you'll see a comment that looks like this:
 ```
 /*
-Theme Name: Homework Help For Kids
+Theme Name: Your WordPress Theme
 Theme URI: http://calumchilds.com/
 Author: Calum Childs
 Author URI: http://calumchilds.com/
@@ -23,7 +23,10 @@ License URI: LICENSE
 Text Domain: homework
 */
 ``` 
-The above CSS comment has to appear at the top of the theme's `style.css` file. It tells WordPress information about the theme and the people that made it. 
+The above CSS comment has to appear at the top of the theme's `style.css` file. It tells WordPress information about the theme and the people that made it. Feel free to change any of the default information. 
+
+*Note: If you change the text domain, make sure to replace **your-wp-theme** with your own text domain in this tutorial.*
+
 ## Displaying the content
 
 ## Adding the styling
@@ -31,7 +34,8 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 ## Customisation
 This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code.
 
-## Extension 1: Add A Sidebar
-## Extension 2: Create A Static Front Page
+## Extension 1: Add a sidebar
+## Extension 2: Create a static front page
 ## Extension 3: Install some plugins
 
+*Note: When you're creating your own WordPress websites, only install plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
