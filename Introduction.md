@@ -4,7 +4,9 @@ Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how t
 We'll be using [Local](https://localwp.com/) to create a local WordPress environment. This means you'll be able to run WordPress without having to worry about web servers or hosting fees!
 
 ## The basics of WordPress themes
-WordPress themes are built in PHP.
+WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
+
+To make a WordPress theme, you *must* have two files: `index.php` and `style.css`. For this tutorial, we'll be creating and using the following files:
 
 ## CSS
 At the top of the theme's `style.css` file, you'll see a comment that looks like this:
@@ -28,3 +30,8 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 
 ## Customisation
 This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code.
+
+## Extension 1: Add A Sidebar
+## Extension 2: Create A Sidebar
+## Extension 3: Create A Sidebar
+
