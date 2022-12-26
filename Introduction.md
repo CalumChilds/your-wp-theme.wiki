@@ -28,7 +28,19 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 *Note: If you change the text domain, make sure to replace **your-wp-theme** with your own text domain in this tutorial.*
 
 ## Displaying the content
+First, we need to tell WordPress how we want to display content on the following page types:
+* blog posts
+* static pages
+* home page
+* search results
 
+So let's get started!
+
+### The Loop
+Blah.
+### Posts and Pages
+Blah.
+### Home Page
 ## Adding the styling
 
 ## Customisation
@@ -38,4 +50,4 @@ This theme is designed so you can change the colours and fonts it uses easily ju
 ## Extension 2: Create a static front page
 ## Extension 3: Install some plugins
 
-*Note: When you're creating your own WordPress websites, only install plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
+*Note: When you're creating your own WordPress websites, only install and activate plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
