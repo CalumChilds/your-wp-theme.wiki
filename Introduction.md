@@ -51,3 +51,5 @@ This theme is designed so you can change the colours and fonts it uses easily ju
 ## Extension 3: Install some plugins
 
 *Note: When you're creating your own WordPress websites, only install and activate plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
+## Extension 4: Try to make your WordPress theme release-ready
+Most WordPress themes that are used on websites are on the [WordPress Theme Directory](https://wordpress.org/themes). Using the [WordPress Theme Developers Handbook](https://developer.wordpress.org/themes/releasing-your-theme/) and other resources, try to make your theme ready to be released into the WordPress Theme Directory.
