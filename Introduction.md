@@ -13,14 +13,14 @@ At the top of the theme's `style.css` file, you'll see a comment that looks like
 ```
 /*
 Theme Name: Your WordPress Theme
-Theme URI: http://calumchilds.com/
+Theme URI: http://yourwebsite.com/
 Author: Calum Childs
-Author URI: http://calumchilds.com/
-Description: Theme specially made for the Homework Help For Kids website.
-Version: 1.0.1
+Author URI: http://yourwebsite.com/
+Description: This is your WordPress theme.
+Version: 1.0.0
 License: GNU General Public License v2 or later
 License URI: LICENSE
-Text Domain: homework
+Text Domain: your-wp-theme
 */
 ``` 
 The above CSS comment has to appear at the top of the theme's `style.css` file. It tells WordPress information about the theme and the people that made it. Feel free to change any of the default information. 
@@ -37,7 +37,12 @@ First, we need to tell WordPress how we want to display content on the following
 So let's get started!
 
 ### The Loop
-Blah.
+If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed:
+
+![image](https://user-images.githubusercontent.com/25369857/213238871-e4f6e8c4-cb5a-471b-8f68-a68b2107c723.png)
+
+To do this, go to `index.php` and after the `get_header();` function, create an if statement 
+
 ### Posts and Pages
 Blah.
 ### Home Page
