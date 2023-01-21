@@ -56,8 +56,8 @@ if ( have_posts() ) :
     while ( have_posts() ) :
         the_post();
 ?>
-<h2><?php the_title(); ?>
-<p><?php the_excerpt(); ?></p>
+<h2 class="post-title"><?php the_title(); ?></h2>
+<p class="post-excerpt"><?php the_excerpt(); ?></p>
 <a class="button" href="<?php the_permalink(); ?>">Read more...</a>
 <?php endwhile; ?>
 <?php endif; ?>
@@ -68,9 +68,13 @@ There's several functions in The Loop. Here's what each of them do:
 * **`the_title()`** gets the post's title
 * **`the_excerpt()`** gets a preview of the blog post (usually the first 50 characters, but you can manually change the excerpt of a post if you wanted to)
 * **`the_permalink()`** gets the blog post's URL
+
+Next up, we're going to be displaying individual posts and pages on our website.
+*Extra info: `index.php` is the default file used if WordPress can't find a template for what it's displaying in your theme (such as a blog post or page).*
 ### Posts and Pages
 Blah.
 ### Home Page
+On some websites, for whatever reason, you want a custom home page rather than a list of blog posts. WordPress allows you to define this in your theme relatively easily in the `front-page.php` file!
 ## Adding the styling
 
 ## Customisation
