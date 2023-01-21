@@ -36,8 +36,8 @@ First, we need to tell WordPress how we want to display content on the following
 
 So let's get started!
 ### Header and Footer
-Firstly, we need to display the header and footer on all our pages. There are two built-in functions that allow us to do this: `get_header()` (which will get our theme's `header.php` file and output it's contents) and `get_footer()` (which will get our theme's footer.php file and output it's contents.)
-In all of your theme's .php files (except for functions.php, header.php and footer.php) enter this code into your files:
+Firstly, we need to display the header and footer on all our pages. There are two built-in functions that allow us to do this: `get_header()` (which will get our theme's `header.php` file and output it's contents) and `get_footer()` (which will get our theme's `footer.php` file and output it's contents.)
+In all of your theme's .php files (except for `functions.php`, `header.php` and `footer.php`) enter this code into your files:
 ```
 <?php get_header(); ?>
 
@@ -49,8 +49,25 @@ If you're creating a blog, you'll want all your blog posts to be displayed on th
 
 ![image](https://user-images.githubusercontent.com/25369857/213238871-e4f6e8c4-cb5a-471b-8f68-a68b2107c723.png)
 
-To do this, go to `index.php` and after the `get_header();` function, create an if statement 
-
+To do this, go to `index.php` and on the line after the `get_header()` function, create an if statement like this:
+```
+<?php
+if ( have_posts() ) :
+    while ( have_posts() ) :
+        the_post();
+?>
+<h2><?php the_title(); ?>
+<p><?php the_excerpt(); ?></p>
+<a class="button" href="<?php the_permalink(); ?>">Read more...</a>
+<?php endwhile; ?>
+<?php endif; ?>
+```
+There's several functions in that code. Here's what each of them do:
+* **have_posts()** checks to see if there are any posts
+* **the_post()** gets the current post information [**check this**]
+* **the_title()** gets the post's title
+* **the_excerpt()** gets a preview of the blog post (usually the first 50 characters, but you can manually change the excerpt of a post if you wanted to)
+* **the_permalink()** gets the blog post's URL
 ### Posts and Pages
 Blah.
 ### Home Page
