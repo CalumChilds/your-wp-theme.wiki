@@ -63,11 +63,11 @@ if ( have_posts() ) :
 <?php endif; ?>
 ```
 There's several functions in The Loop. Here's what each of them do:
-* `**have_posts()**` checks to see if there are any posts
-* `**the_post()**` gets the current post information [**check this**]
-* `**the_title()**` gets the post's title
-* `**the_excerpt()**` gets a preview of the blog post (usually the first 50 characters, but you can manually change the excerpt of a post if you wanted to)
-* `**the_permalink()**` gets the blog post's URL
+* **`have_posts()`** checks to see if there are any posts
+* **`the_post()`** gets the current post information [**check this**]
+* **`the_title()`** gets the post's title
+* **`the_excerpt()`** gets a preview of the blog post (usually the first 50 characters, but you can manually change the excerpt of a post if you wanted to)
+* **`the_permalink()`** gets the blog post's URL
 ### Posts and Pages
 Blah.
 ### Home Page
