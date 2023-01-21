@@ -35,7 +35,15 @@ First, we need to tell WordPress how we want to display content on the following
 * search results
 
 So let's get started!
+### Header and Footer
+Firstly, we need to display the header and footer on all our pages. There are two built-in functions that allow us to do this: `get_header()` (which will get our theme's `header.php` file and output it's contents) and `get_footer()` (which will get our theme's footer.php file and output it's contents.)
+In all of your theme's .php files (except for functions.php, header.php and footer.php) enter this code into your files:
+```
+<?php get_header(); ?>
 
+<?php get_footer(); ?>
+```
+*Extra info: If you want to have multiple headers or footers in your theme (such as a different header for your home page or a different footer for your about page), you could declare your header function as `get_header('home')` which would get the `header-home.php` file if it existed and the default header file (`header.php`) if if didn't.*
 ### The Loop
 If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed:
 
