@@ -103,6 +103,14 @@ The code in `page.php` is roughly the same as above, but with a few minor change
 ```
 ### Home Page
 On some websites, for whatever reason, you want a custom home page rather than a list of blog posts. WordPress allows you to define this in your theme relatively easily in the `front-page.php` file!
+
+![image](https://user-images.githubusercontent.com/25369857/214620899-cead850e-4c5b-471b-b48a-c1d436c47782.png)
+
+![image](https://user-images.githubusercontent.com/25369857/214621091-aa29f528-7d3b-417b-ade7-1e11557e32fe.png)
+
+![image](https://user-images.githubusercontent.com/25369857/214621172-60a12496-3409-4250-9b6a-48dd29f95d25.png)
+
+
 ## Adding the styling
 
 ## Customisation
