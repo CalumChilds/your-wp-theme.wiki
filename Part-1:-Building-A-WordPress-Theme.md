@@ -74,11 +74,33 @@ Next up, we're going to be displaying individual posts and pages on our website.
 ### Posts and Pages
 To display posts and pages differently, we'll need to use two different templates: `single.php` and `page.php`. The `single.php` template dictates how a blog post will be displayed. The `page.php` template dictates how pages are displayed.
 *Extra info: If there isn't a `page.php` template but there is a `single.php` template, it will use `single.php` to display the page.*
-In the `single.php` file, write this code:
+In the **`single.php`** file, write this code on the line after the `get_header()` function:
 ```
+<?php
+    while ( have_posts() ):
+      the_post();
+?>
+<h1 class="post-title"><?php the_title(); ?></h1>
+<p align="center"><?php echo get_the_date(); ?> | <?php the_category(', '); ?></p>
+<?php the_content(); ?>
+<?php the_post_navigation(); ?>
 ```
 Here's what each of those functions that we haven't seen already do:
-* **`function_name()`** does this
+* **`the_content()`** gets the post or page's content
+* **`get_the_date()`** gets the date the blog post was published
+* **`the_category()`** gets all the categories that the blog post is part of and separates them with a comma and a space (', ')
+* **`the_post_navigation()`** displays links to the previous and next posts
+
+The code in `page.php` is roughly the same as above, but with a few minor changes, as you'll see below:
+```
+<?php
+    while ( have_posts() ):
+      the_post();
+?>
+<h1 class="page-title"><?php the_title(); ?></h1>
+<p align="center"><?php echo get_the_date(); ?></p>
+<?php the_content(); ?>
+```
 ### Home Page
 On some websites, for whatever reason, you want a custom home page rather than a list of blog posts. WordPress allows you to define this in your theme relatively easily in the `front-page.php` file!
 ## Adding the styling
