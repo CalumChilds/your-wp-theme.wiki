@@ -1,1 +1,1 @@
-​
+​Hello! This is a 2-part tutorial which, by the end of it, you'll have built a WordPress theme and a fully-functioning e-commerce store. Click the "Part 1: Building A WordPress Theme" option on the right and let's dive right in!
