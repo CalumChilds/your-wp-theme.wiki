@@ -1,0 +1,1 @@
+Now that you've built your own WordPress theme, we're going to turn that into a full-blown e-commerce store!
