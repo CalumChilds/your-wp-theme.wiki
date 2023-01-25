@@ -114,8 +114,21 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ## Adding the styling
 
 ## Customisation
-This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code.
-
+This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code. We're going to do this using CSS variables. We'll define them like this:
+```
+:root {
+    --font-family: 'Arial', sans-serif; // change this
+    --background-colour: #FFFFFF;
+    --text-colour: #111111;
+    --link-colour: blue;
+}
+```
+Firstly, we're going to style the navigation bar, like this:
+```
+```
+Then we'll do everything else:
+```
+```
 ## Extension 1: Add a sidebar
 ## Extension 2: Create a static front page
 ## Extension 3: Install some plugins
