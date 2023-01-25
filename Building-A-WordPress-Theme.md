@@ -72,7 +72,13 @@ There's several functions in The Loop. Here's what each of them do:
 Next up, we're going to be displaying individual posts and pages on our website.
 *Extra info: `index.php` is the default file used if WordPress can't find a template for what it's displaying in your theme (such as a blog post or page).*
 ### Posts and Pages
-Blah.
+To display posts and pages differently, we'll need to use two different templates: `single.php` and `page.php`. The `single.php` template dictates how a blog post will be displayed. The `page.php` template dictates how pages are displayed.
+*Extra info: If there isn't a `page.php` template but there is a `single.php` template, it will use `single.php` to display the page.*
+In the `single.php` file, write this code:
+```
+```
+Here's what each of those functions that we haven't seen already do:
+* **`function_name()`** does this
 ### Home Page
 On some websites, for whatever reason, you want a custom home page rather than a list of blog posts. WordPress allows you to define this in your theme relatively easily in the `front-page.php` file!
 ## Adding the styling
