@@ -14,7 +14,7 @@ At the top of the theme's `style.css` file, you'll see a comment that looks like
 /*
 Theme Name: Your WordPress Theme
 Theme URI: http://yourwebsite.com/
-Author: Calum Childs
+Author: Your Name
 Author URI: http://yourwebsite.com/
 Description: This is your WordPress theme.
 Version: 1.0.0
@@ -27,6 +27,16 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 
 *Note: If you change the text domain, make sure to replace **your-wp-theme** with your own text domain in this tutorial.*
 
+This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code. We're going to do this using CSS variables. We'll define them like this:
+```
+:root {
+    --font-family: 'Arial', sans-serif; // change this
+    --background-colour: #FFFFFF;
+    --text-colour: #111111;
+    --link-colour: blue;
+}
+```
+You'll see how this comes in handy as we build our WordPress theme.
 ## Displaying the content
 First, we need to tell WordPress how we want to display content on the following page types:
 * blog posts
@@ -70,10 +80,13 @@ There's several functions in The Loop. Here's what each of them do:
 * **`the_permalink()`** gets the blog post's URL
 
 Next up, we're going to be displaying individual posts and pages on our website.
+
 *Extra info: `index.php` is the default file used if WordPress can't find a template for what it's displaying in your theme (such as a blog post or page).*
 ### Posts and Pages
 To display posts and pages differently, we'll need to use two different templates: `single.php` and `page.php`. The `single.php` template dictates how a blog post will be displayed. The `page.php` template dictates how pages are displayed.
+
 *Extra info: If there isn't a `page.php` template but there is a `single.php` template, it will use `single.php` to display the page.*
+
 In the **`single.php`** file, write this code on the line after the `get_header()` function:
 ```
 <?php
@@ -114,24 +127,11 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ## Adding the styling
 
 ## Customisation
-This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code. We're going to do this using CSS variables. We'll define them like this:
-```
-:root {
-    --font-family: 'Arial', sans-serif; // change this
-    --background-colour: #FFFFFF;
-    --text-colour: #111111;
-    --link-colour: blue;
-}
-```
-Firstly, we're going to style the navigation bar, like this:
-```
-```
-Then we'll do everything else:
-```
-```
+
 ## Extension 1: Add a sidebar
 ## Extension 2: Create a static front page
 ## Extension 3: Install some plugins
+There are over 60,000 WordPress plugins that you can install! Have a look and install some plugins that you like the look of (**but don't install anything with WooCommerce in the name just yet, we'll be doing that next!**)
 
 *Note: When you're creating your own WordPress websites, only install and activate plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
 ## Extension 4: Try to make your WordPress theme release-ready
