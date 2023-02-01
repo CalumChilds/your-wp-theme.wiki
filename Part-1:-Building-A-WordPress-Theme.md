@@ -152,10 +152,9 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ## Customisation
 
 ## Extension 1: Add a sidebar
-## Extension 2: Create a static front page
-## Extension 3: Install some plugins
+## Extension 2: Install some plugins
 There are over 60,000 WordPress plugins that you can install! Have a look and install some plugins that you like the look of (**but don't install anything with WooCommerce in the name just yet, we'll be doing that next!**)
 
 *Note: When you're creating your own WordPress websites, only install and activate plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
-## Extension 4: Try to make your WordPress theme release-ready
+## Extension 3: Try to make your WordPress theme release-ready
 Most WordPress themes that are used on websites are on the [WordPress Theme Directory](https://wordpress.org/themes). Using the [WordPress Theme Developers Handbook](https://developer.wordpress.org/themes/releasing-your-theme/) and other resources, try to make your theme ready to be released into the WordPress Theme Directory.
