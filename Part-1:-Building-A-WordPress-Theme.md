@@ -54,6 +54,29 @@ In all of your theme's .php files (except for `functions.php`, `header.php` and 
 <?php get_footer(); ?>
 ```
 *Extra info: If you want to have multiple headers or footers in your theme (such as a different header for your home page or a different footer for your about page), you could declare your header function as `get_header('home')` which would get the `header-home.php` file if it existed and the default header file (`header.php`) if if didn't.*
+
+Then go into your `header.php` file and enter this code:
+```
+<!DOCTYPE html>
+<html>
+<head>
+// PUT STYLESHEET STUFF HERE
+<?php wp_head(); ?>
+</head>
+<body>
+// PUT NAVIGATION CODE HERE
+```
+The `wp_head()` function acts as a hook for plugins and core WordPress functions to add stylesheets and scripts to the website.
+
+Now go into your `footer.php` file and enter this code:
+```
+<footer>
+<?php wp_footer(); ?>
+</footer>
+</body>
+</html>
+```
+The `wp_footer()` function is similar to the `wp_head()` function, except it's for the footer. It should always be placed before the `</body>` tag.
 ### The Loop
 If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed:
 
