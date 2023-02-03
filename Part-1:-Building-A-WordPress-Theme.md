@@ -159,9 +159,11 @@ On some websites, for whatever reason, you want a custom home page rather than a
 
 ![image](https://user-images.githubusercontent.com/25369857/214620899-cead850e-4c5b-471b-b48a-c1d436c47782.png)
 
-![image](https://user-images.githubusercontent.com/25369857/214621091-aa29f528-7d3b-417b-ade7-1e11557e32fe.png)
+![image](https://user-images.githubusercontent.com/25369857/216607172-798f975f-a73c-4cfe-b673-4d36064f88a3.png)
 
-![image](https://user-images.githubusercontent.com/25369857/214621172-60a12496-3409-4250-9b6a-48dd29f95d25.png)
+![image](https://user-images.githubusercontent.com/25369857/216607283-438ffd37-8c48-4183-8888-29ac59dcf29a.png)
+
+![image](https://user-images.githubusercontent.com/25369857/216607254-4d308d40-e56e-4022-9eb5-f1993ba40d0a.png)
 
 
 ## Adding the styling
