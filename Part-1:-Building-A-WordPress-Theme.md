@@ -171,7 +171,9 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ## Customisation
 
 ## Extension 1: Add a sidebar
-Try to add a sidebar to your blog. *(Hint: One of the steps requires you to add the `get_sidebar()` function.)*
+Try to add a sidebar to your website. When you've managed to do that, add a search bar and a list of the latest posts to your new sidebar.
+
+*(Hint: One of the steps requires you to add the `get_sidebar()` function in certain places within your code.)*
 ## Extension 2: Install some plugins
 There are over 60,000 WordPress plugins that you can install! Have a look and install some plugins that you like the look of (**but don't install anything with WooCommerce in the name just yet, we'll be doing that next!**)
 
