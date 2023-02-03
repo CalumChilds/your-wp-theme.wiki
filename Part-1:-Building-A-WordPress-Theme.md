@@ -84,12 +84,15 @@ The `wp_nav_menu()` function gets the items in the primary menu.
 Now go into your `footer.php` file and enter this code:
 ```
 <footer>
+<p>&copy; <?php bloginfo('name'); ?> 2023 All Rights Reserved</p>
 <?php wp_footer(); ?>
 </footer>
 </body>
 </html>
 ```
 The `wp_footer()` function is similar to the `wp_head()` function, except it's for the footer. It should always be placed before the `</body>` tag.
+
+The `bloginfo('name')` function gets the website's name.
 ### The Loop
 If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed:
 
@@ -166,6 +169,7 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ## Customisation
 
 ## Extension 1: Add a sidebar
+Try to add a sidebar to your blog. *(Hint: One of the steps requires you to add the `get_sidebar()` function.)*
 ## Extension 2: Install some plugins
 There are over 60,000 WordPress plugins that you can install! Have a look and install some plugins that you like the look of (**but don't install anything with WooCommerce in the name just yet, we'll be doing that next!**)
 
