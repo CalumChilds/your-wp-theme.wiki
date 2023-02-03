@@ -132,6 +132,7 @@ In the **`single.php`** file, write this code on the line after the `get_header(
 <h1 class="post-title"><?php the_title(); ?></h1>
 <p align="center"><?php echo get_the_date(); ?> | <?php the_category(', '); ?></p>
 <?php the_content(); ?>
+<?php endwhile; ?>
 <?php the_post_navigation(); ?>
 ```
 Here's what each of those functions that we haven't seen already do:
