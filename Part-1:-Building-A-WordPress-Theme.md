@@ -94,7 +94,7 @@ The `wp_footer()` function is similar to the `wp_head()` function, except it's f
 
 The `bloginfo('name')` function gets the website's name.
 ### The Loop
-If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed:
+If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed on a WordPress website:
 
 ![image](https://user-images.githubusercontent.com/25369857/213238871-e4f6e8c4-cb5a-471b-8f68-a68b2107c723.png)
 
