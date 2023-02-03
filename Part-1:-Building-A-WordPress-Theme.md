@@ -60,13 +60,26 @@ Then go into your `header.php` file and enter this code:
 <!DOCTYPE html>
 <html>
 <head>
-// PUT STYLESHEET STUFF HERE
+<link rel="stylesheet" href="<?php echo get_stylesheet_directory_uri(); ?>/style.css">
+<script src="<?php echo get_stylesheet_directory_uri(); ?>/js/script.js" type="text/javascript"></script>
 <?php wp_head(); ?>
 </head>
 <body>
-// PUT NAVIGATION CODE HERE
+	<nav id="site-navigation" class="main-navigation">
+			<button class="menu-toggle" aria-controls="primary-menu" aria-expanded="false">Menu</button>
+			<?php
+			wp_nav_menu(
+				array(
+					'theme_location' => 'menu-1',
+					'menu_id'        => 'primary-menu',
+				)
+			);
+			?>
+	</nav>
 ```
 The `wp_head()` function acts as a hook for plugins and core WordPress functions to add stylesheets and scripts to the website.
+
+The `wp_nav_menu()` function gets the items in the primary menu.
 
 Now go into your `footer.php` file and enter this code:
 ```
