@@ -201,6 +201,8 @@ if ( have_posts() ) :
 <?php endif; ?>
 <?php get_footer(); ?>
 ```
+## Customisation
+And that's it, you've built your first WordPress theme! Feel free to change the default colours and font using the CSS variables at the top of `style.css`. If you want to do some more work on your WordPress theme, have a look at the extension tasks below: 
 
 ## Extension 1: Add a sidebar
 Try to add a sidebar to your website. When you've managed to do that, add a search bar and a list of the latest posts to your new sidebar.
