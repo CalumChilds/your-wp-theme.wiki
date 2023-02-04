@@ -1,15 +1,19 @@
 Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how to build a basic WordPress theme from scratch to use on your own blog or website. Let's jump right in!
 
 ## Installation of local environment
-We'll be using [Local](https://localwp.com/) to create a local WordPress environment. This means you'll be able to run WordPress without having to worry about web servers or hosting fees!
+We'll be using [Local](https://localwp.com/) to create a local WordPress environment. This means you'll be able to run WordPress without having to worry about web servers or hosting fees! 
+
+Before you get started with this tutorial, make sure you've downloaded and installed this software.
 
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
 
-To make a WordPress theme, you *must* have two files: `index.php` and `style.css`. For this tutorial, we'll be creating and using the following files:
+To make a WordPress theme, you *must* have two files: `index.php` and `style.css`. All the files that you'll need for this tutorial are included in this GitHub repository (([https://github.com/CalumChilds/BuildAWordPressTheme](https://github.com/CalumChilds/BuildAWordPressTheme)).
+
+You can download these files by clicking the green "Code" button on the top-right, then by clicking "Download ZIP".
 
 ## CSS
-At the top of the theme's `style.css` file, you'll see a comment that looks like this:
+Open the theme's `style.css` file. At the top of the file, you'll see a comment that looks like this:
 ```
 /*
 Theme Name: Your WordPress Theme
@@ -101,15 +105,22 @@ If you're creating a blog, you'll want all your blog posts to be displayed on th
 To do this, go to `index.php` and on the line after the `get_header()` function, create an if statement like this:
 ```
 <?php
+<?php get_header(); ?>
+<h1 class="site-title align-center">Welcome to <?php bloginfo('name'); ?>!</h1>
+<h2 class="site-tagline align-center"><?php bloginfo('description'); ?></h2>
+<?php
 if ( have_posts() ) :
     while ( have_posts() ) :
         the_post();
 ?>
-<h2 class="post-title"><?php the_title(); ?></h2>
-<p class="post-excerpt"><?php the_excerpt(); ?></p>
-<a class="button" href="<?php the_permalink(); ?>">Read more...</a>
+<div class="post">
+    <h2 class="post-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
+    <p class="post-excerpt"><?php the_excerpt(); ?></p>
+    <a class="button" href="<?php the_permalink(); ?>">Read more...</a>
+</div>
 <?php endwhile; ?>
 <?php endif; ?>
+<?php get_footer(); ?>
 ```
 There's several functions in The Loop. Here's what each of them do:
 * **`have_posts()`** checks to see if there are any posts
