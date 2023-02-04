@@ -8,7 +8,7 @@ Before you get started with this tutorial, make sure you've downloaded and insta
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
 
-To make a WordPress theme, you *must* have two files: `index.php` and `style.css`. All the files that you'll need for this tutorial are included in this GitHub repository (([https://github.com/CalumChilds/BuildAWordPressTheme](https://github.com/CalumChilds/BuildAWordPressTheme)).
+To make a WordPress theme, you *must* have two files: `index.php` and `style.css`. All the files that you'll need for this tutorial are included in [https://github.com/CalumChilds/BuildAWordPressTheme](this GitHub repository).
 
 You can download these files by clicking the green "Code" button on the top-right, then by clicking "Download ZIP".
 
@@ -175,11 +175,6 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ![image](https://user-images.githubusercontent.com/25369857/216607283-438ffd37-8c48-4183-8888-29ac59dcf29a.png)
 
 ![image](https://user-images.githubusercontent.com/25369857/216607254-4d308d40-e56e-4022-9eb5-f1993ba40d0a.png)
-
-
-## Adding the styling
-
-## Customisation
 
 ## Extension 1: Add a sidebar
 Try to add a sidebar to your website. When you've managed to do that, add a search bar and a list of the latest posts to your new sidebar.
