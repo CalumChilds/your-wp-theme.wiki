@@ -8,7 +8,7 @@ Before you get started with this tutorial, make sure you've downloaded and insta
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
 
-To make a WordPress theme, you *must* have two files: `index.php` and `style.css`.
+All WordPress themes *must* have these two files: `index.php` and `style.css`.
 
 All the files that you'll need for this tutorial are included in this GitHub repository (although they are all blank except for the style.css, as we'll find out.)
 
