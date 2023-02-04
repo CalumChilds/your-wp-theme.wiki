@@ -36,10 +36,11 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code. We're going to do this using CSS variables. We'll define them like this:
 ```
 :root {
-    --font-family: 'Arial', sans-serif; // change this
-    --background-colour: #FFFFFF;
-    --text-colour: #111111;
-    --link-colour: blue;
+    --font-family: 'Work Sans', sans-serif;
+    --background-colour: #CEE5EB;
+    --main-colour: #124E83;
+    --paragraph-colour: #111111;
+    --link-colour: #4753FF;
 }
 ```
 You'll see how this comes in handy as we build our WordPress theme.
@@ -177,6 +178,29 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ![image](https://user-images.githubusercontent.com/25369857/216607283-438ffd37-8c48-4183-8888-29ac59dcf29a.png)
 
 ![image](https://user-images.githubusercontent.com/25369857/216607254-4d308d40-e56e-4022-9eb5-f1993ba40d0a.png)
+
+## Search Results
+For our search results page, we'll use the same code as we did for `index.php`. The only difference will be that we'll display "We found X results for (search query)" as a heading at the top of the page.
+
+Go into the `search.php` file and enter this code:
+
+```
+<?php get_header(); ?>
+<h1 class="page-title">We found X results for (search query)</h1>
+<?php
+if ( have_posts() ) :
+    while ( have_posts() ) :
+        the_post();
+?>
+<div class="post">
+    <h2 class="post-title"><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
+    <p class="post-excerpt"><?php the_excerpt(); ?></p>
+    <a class="button" href="<?php the_permalink(); ?>">Read more...</a>
+</div>
+<?php endwhile; ?>
+<?php endif; ?>
+<?php get_footer(); ?>
+```
 
 ## Extension 1: Add a sidebar
 Try to add a sidebar to your website. When you've managed to do that, add a search bar and a list of the latest posts to your new sidebar.
