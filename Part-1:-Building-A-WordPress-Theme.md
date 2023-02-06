@@ -13,6 +13,20 @@ Make sure you've downloaded and installed this software, then do the following:
 
 Local will now create a local WordPress website. If you get any notifications about privileges being required (usually titled "Host Redirection"), just click on them and press "Yes".
 
+Once the website is set up, select the "WP Admin" button (circled below:)
+
+![image](https://user-images.githubusercontent.com/25369857/217039674-e769700f-47b9-43f9-b3a4-92a93e5cb172.png)
+
+Then enter your username and password. You'll then be redirected to this page. Hover over "Appearance", then click on "Themes".
+
+![image](https://user-images.githubusercontent.com/25369857/217040793-ca343257-476c-472c-bc1a-776f4367fe3f.png)
+
+![image](https://user-images.githubusercontent.com/25369857/217040985-98d28ab5-6871-4f85-9f29-5042a757408e.png)
+
+![image](https://user-images.githubusercontent.com/25369857/217041157-e68c23f7-bb6a-4f80-987b-5a1c6123cfd1.png)
+
+[**put download of your-wp-theme.zip here**]
+
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
 
