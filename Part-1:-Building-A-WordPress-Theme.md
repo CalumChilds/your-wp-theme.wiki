@@ -3,7 +3,15 @@ Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how t
 ## Installation of local environment
 We'll be using [Local](https://localwp.com/) to create a local WordPress environment. This means you'll be able to run WordPress without having to worry about web servers or hosting fees! 
 
-Before you get started with this tutorial, make sure you've downloaded and installed this software.
+Make sure you've downloaded and installed this software, then do the following:
+1. Click the + button on the bottom-left to create a local website.
+2. Select the "Create a new site" option, then click "Continue".
+3. Enter your website's name. This can be anything you want. Then click "Continue".
+4. Keep the "Preferred" option selected and press "Continue".
+5. For the username and password, use something simple that you'll remember (such as admin) for both the username and password. (When creating live WordPress websites, do make sure you set the username to something than admin and choose a strong password with letters, numbers and special characters.)
+6. Once you're done, click "Add Site".
+
+Local will now create a local WordPress website. If you get any notifications about privileges being required (usually titled "Host Redirection"), just click on them and press "Yes".
 
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
