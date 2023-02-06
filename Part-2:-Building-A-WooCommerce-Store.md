@@ -26,3 +26,5 @@ Fill in the product title and description fields, since we'll be looking at the 
 ## Adding the basket button
 
 ## Extension 1: Add to (or replace) default WooCommerce styling
+
+## Extension 2: Create a digital product
