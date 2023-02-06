@@ -3,6 +3,13 @@ Now that you've built your own WordPress theme, we're going to turn that into a 
 WooCommerce is mostly used for selling physical products, but you can also use it to sell digital products (such as website templates, images and e-books).
 
 ## Installing WooCommerce
+To install a new plugin, hover over the Plugins button on the left, then click "Add New", as shown below:
+
+![image](https://user-images.githubusercontent.com/25369857/217007326-4dfba0c8-ab65-436e-a7b4-acbf272df1f2.png)
+
+![image](https://user-images.githubusercontent.com/25369857/217007728-841fddba-6c14-423e-ac13-c0eff4a35947.png)
+
+![image](https://user-images.githubusercontent.com/25369857/217008281-89b09caa-50e6-4952-9526-eb2ad0de7401.png)
 
 ## Adding theme support
 
