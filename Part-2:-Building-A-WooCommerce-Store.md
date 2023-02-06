@@ -45,14 +45,19 @@ Then click the arrow circled in red then the one circled in blue:
 
 Then scroll to the bottom and click "Continue".
 When you're on the next screen, click the blue "Continue with my active theme" button.
+
 ![image](https://user-images.githubusercontent.com/25369857/217015268-b0db00f5-8557-4be4-b83d-e7298eca2d4c.png)
+
 And, that's it! You've now completed the setup process for your WooCommerce store. The next step is to add support in our theme for it.
 ## Adding theme support
 
-Whilst this step isn't required, it's a good idea to declare that your theme supports WooCommerce. Add this code to your `functions.php` file:
+Whilst this step isn't required, it's a good idea to declare that your theme supports WooCommerce. Add this code to your `functions.php` file after the `your_wp_theme_setup()` method (but before the `?>` at the bottom of the file:
 
 ```
-
+function your_wp_theme_woocommerce_support() {
+	add_theme_support('woocommerce');
+}
+add_action('after_setup_theme','your_wp_theme_woocommerce_support');
 ```
 We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, go to `header.php` and enter the following code after [**enter point where dynamically-created nav bar ends here**]:
 
