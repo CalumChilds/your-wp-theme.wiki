@@ -23,4 +23,6 @@ Next up, we're going to create some products for our online store. To do this, g
 Fill in the product title and description fields, since we'll be looking at the different ways on how you can customise a product listing. To do this, scroll down to the bottom of the page 
 ## Setting up payment options
 
-## 
+## Adding the basket button
+
+## Extension 1: Add to (or replace) default WooCommerce styling
