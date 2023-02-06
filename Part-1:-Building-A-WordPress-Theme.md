@@ -44,6 +44,47 @@ This theme is designed so you can change the colours and fonts it uses easily ju
 }
 ```
 You'll see how this comes in handy as we build our WordPress theme.
+## Setting up the theme's functionality
+Before we start writing the theme files, we need to let WordPress know what features our theme supports. To do this, we need to create a `your_wp_theme_setup()` method in `functions.php` like this (you don't have to write the comments if you don't want to:)
+
+```
+<?php
+function your_wp_theme_setup() {
+		// Add default posts and comments RSS feed links to <head>
+		add_theme_support( 'automatic-feed-links' );
+
+		// Lets WordPress generate the <title> tag value for us
+		add_theme_support( 'title-tag' );
+		// Lets WordPress know that our theme allows us to add a featured image for each post/page
+		add_theme_support( 'post-thumbnails' );
+		// This theme uses wp_nav_menu() in one location.
+		register_nav_menus(
+			array(
+				'menu-1' => esc_html__( 'Primary', 'your_wp_theme' ),
+			)
+		);
+		// Adds support for HTML5 elements
+		add_theme_support(
+			'html5',
+			array(
+				'search-form',
+				'comment-form',
+				'comment-list',
+				'gallery',
+				'caption',
+				'style',
+				'script',
+			)
+		);
+		add_theme_support('responsive-embeds');
+		add_theme_support( 'customize-selective-refresh-widgets' );
+		// Lets WordPress add CSS styling for Gutenberg block elements in our theme
+		add_theme_support( 'wp-block-styles' );
+		add_theme_support('custom-header');
+	}
+	add_action( 'after_setup_theme', 'your_wp_theme_setup' );
+```
+Now we've done that, let's tell WordPress how to display our content!
 ## Displaying the content
 First, we need to tell WordPress how we want to display content on the following page types:
 * blog posts
