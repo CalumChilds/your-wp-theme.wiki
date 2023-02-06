@@ -39,6 +39,14 @@ Click the down arrow (circled in red below:)
 
 ![image](https://user-images.githubusercontent.com/25369857/217014086-58ffb338-84f4-4e4d-b364-ff1e41205c19.png)
 
+Then click the arrow circled in red then the one circled in blue:
+
+![image](https://user-images.githubusercontent.com/25369857/217014830-14674eda-0f8f-40a6-87ef-7d7e2e1bea5a.png)
+
+Then scroll to the bottom and click "Continue".
+When you're on the next screen, click the blue "Continue with my active theme" button.
+![image](https://user-images.githubusercontent.com/25369857/217015268-b0db00f5-8557-4be4-b83d-e7298eca2d4c.png)
+And, that's it! You've now completed the setup process for your WooCommerce store. The next step is to add support in our theme for it.
 ## Adding theme support
 
 Whilst this step isn't required, it's a good idea to declare that your theme supports WooCommerce. Add this code to your `functions.php` file:
