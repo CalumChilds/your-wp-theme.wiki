@@ -11,6 +11,10 @@ To install a new plugin, hover over the Plugins button on the left, then click "
 
 ![image](https://user-images.githubusercontent.com/25369857/217008281-89b09caa-50e6-4952-9526-eb2ad0de7401.png)
 
+(The Installation process may take a few minutes.) Once it's installed, click the blue "Activate" button.
+
+*Extra info: Until you "Activate" a plugin, it's code isn't run on the website and you can't access any of it's functionality. You can always deactivate a plugin at any time, although beware that you will loose the plugin's functionality until you activate it again.*
+
 ## Adding theme support
 
 Whilst this step isn't required, it's a good idea to declare that your theme supports WooCommerce. Add this code to your `functions.php` file:
