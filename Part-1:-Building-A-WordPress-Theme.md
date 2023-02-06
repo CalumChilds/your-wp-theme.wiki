@@ -37,10 +37,10 @@ This theme is designed so you can change the colours and fonts it uses easily ju
 ```
 :root {
     --font-family: 'Work Sans', sans-serif;
-    --background-colour: #CEE5EB;
-    --main-colour: #124E83;
+    --background-colour: white;
+    --main-colour: #111111;
     --paragraph-colour: #111111;
-    --link-colour: #4753FF;
+    --link-colour: blue;
 }
 ```
 You'll see how this comes in handy as we build our WordPress theme.
