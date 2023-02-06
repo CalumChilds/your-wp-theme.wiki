@@ -15,6 +15,30 @@ To install a new plugin, hover over the Plugins button on the left, then click "
 
 *Extra info: Until you "Activate" a plugin, it's code isn't run on the website and you can't access any of it's functionality. You can always deactivate a plugin at any time, although beware that you will loose the plugin's functionality until you activate it again.*
 
+When you've activated WooCommerce, you should see a screen like this:
+
+![image](https://user-images.githubusercontent.com/25369857/217009675-9aa4afc6-4249-4b69-b397-fd13530addb0.png)
+
+Because this is a demonstration website we're creating, you don't need to enter your actual address (but you can if you want.) You can always enter a fake address like this (but keep the email address the same as it already is:)
+
+![image](https://user-images.githubusercontent.com/25369857/217009979-6f020f86-54f7-4949-b091-0d933d5810c4.png)
+
+You'll then see a pop-up that asks you if you want to share usage data with the WooCommerce developers. You can click either option - it won't affect the WooCommerce functionality.
+
+For the third step, you'll see a screen like this. There are multiple product types that you can sell with WooCommerce (most of them require you to pay for extra software), but since this is a tutorial, select the "Physical products" and "Downloads" options.
+
+![image](https://user-images.githubusercontent.com/25369857/217012388-8b3492ce-b475-416d-935d-e694e6c4d505.png)
+
+When you see a screen like the one shown below, click the **Free Features** tab.
+
+![image](https://user-images.githubusercontent.com/25369857/217013387-c481db14-223e-4e5a-8af7-5699598d1f71.png)
+
+WooCommerce wants to install some extra plugins that it thinks will make your website easier-to-use. Because we're building a demo site, we probably won't use most of these plugins (although you probably will if you decide to build your own online store!)
+
+Click the down arrow (circled in red below:) 
+
+![image](https://user-images.githubusercontent.com/25369857/217014086-58ffb338-84f4-4e4d-b364-ff1e41205c19.png)
+
 ## Adding theme support
 
 Whilst this step isn't required, it's a good idea to declare that your theme supports WooCommerce. Add this code to your `functions.php` file:
