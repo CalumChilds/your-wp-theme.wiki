@@ -32,14 +32,15 @@ Then next to the "Add Themes" heading, click the "Upload Theme" button:
 ![image](https://user-images.githubusercontent.com/25369857/217041157-e68c23f7-bb6a-4f80-987b-5a1c6123cfd1.png)
 
 Click Browse, then select the **your-wp-theme.zip** file we downloaded earlier and upload it.
-[screenshot here]
+![image](https://user-images.githubusercontent.com/25369857/217354461-560cea85-f6e4-492d-8229-f136b12c316d.png)
 
 You should see something that looks like this. Click "Activate" to activate the theme onto your website.
-[screenshot here]
+![image](https://user-images.githubusercontent.com/25369857/217354589-80e20bf2-66cf-4139-8705-0206c1a08f4d.png)
 
 Go to the front page of your website where you should see something like this:
-[screenshot here]
-Don't worry about the text, we'll be removing it in the next step.
+![image](https://user-images.githubusercontent.com/25369857/217354693-dc56f534-4207-4fdb-b01b-00a1fd7fd866.png)
+
+Don't worry about the white screen, we'll be adding something to it in the next step.
 
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
