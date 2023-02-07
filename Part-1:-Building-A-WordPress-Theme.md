@@ -1,7 +1,7 @@
 Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how to build a basic WordPress theme from scratch to use on your own blog or website. Let's get started!
 
 ## Getting the starter files
-We're going to upload a blank(ish) WordPress theme to our website in our set up of our local environment. To get the files for this, [...]
+We're going to upload a blank(ish) WordPress theme to our website in our set up of our local environment. To get the files for this, just go to [https://github.com/CalumChilds/your-wp-theme/archive/refs/heads/main.zip](https://github.com/CalumChilds/your-wp-theme/archive/refs/heads/main.zip). Make sure you rename the zip file to **your-wp-theme.zip.**.
 
 ## Installation of local environment
 We'll be using [Local](https://localwp.com/) to create a local WordPress environment on our computer. This means you'll be able to run WordPress without having to worry about web servers or hosting fees! 
@@ -31,16 +31,24 @@ Next to the "Themes" heading, click the "Add New" button:
 Then next to the "Add Themes" heading, click the "Upload Theme" button:
 ![image](https://user-images.githubusercontent.com/25369857/217041157-e68c23f7-bb6a-4f80-987b-5a1c6123cfd1.png)
 
-[**put download of your-wp-theme.zip here**]
+Click Browse, then select the **your-wp-theme.zip** file we downloaded earlier and upload it.
+[screenshot here]
+
+You should see something that looks like this. Click "Activate" to activate the theme onto your website.
+[screenshot here]
+
+Go to the front page of your website where you should see something like this:
+[screenshot here]
+Don't worry about the text, we'll be removing it in the next step.
 
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
 
 All WordPress themes *must* have these two files: `index.php` and `style.css`.
 
-All the files that you'll need for this tutorial are included in this GitHub repository (all the files should be blank except for style.css.)
+We will need more files than just these two, but they are all included in the theme we just uploaded.
 
-You can download these files by clicking the green "Code" button on the top-right, then by clicking "Download ZIP".
+Next up, we'll be looking at the CSS of the theme and how you can customise it.
 
 ## CSS
 Open the theme's `style.css` file. At the top of the file, you'll see a comment that looks like this:
