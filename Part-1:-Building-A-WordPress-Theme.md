@@ -37,7 +37,7 @@ Click Browse, then select the **your-wp-theme.zip** file we downloaded earlier a
 You should see something that looks like this. Click "Activate" to activate the theme onto your website.
 ![image](https://user-images.githubusercontent.com/25369857/217354589-80e20bf2-66cf-4139-8705-0206c1a08f4d.png)
 
-Go to the front page of your website where you should see a blank white screen. Don't worry about it (there's a white screen because there isn't any PHP code in our theme yet!)
+Go to the front page of your website where you should see a blank white screen. **Don't worry about it!** (there's a white screen because there isn't any PHP code in our theme yet!)
 
 ## The basics of WordPress themes
 WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
