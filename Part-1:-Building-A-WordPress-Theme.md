@@ -1,9 +1,12 @@
-Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how to build a basic WordPress theme from scratch to use on your own blog or website. Let's jump right in!
+Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how to build a basic WordPress theme from scratch to use on your own blog or website. Let's get started!
+
+## Getting the starter files
+We're going to upload a blank(ish) WordPress theme to our website in our set up of our local environment. To get the files for this, [...]
 
 ## Installation of local environment
-We'll be using [Local](https://localwp.com/) to create a local WordPress environment. This means you'll be able to run WordPress without having to worry about web servers or hosting fees! 
+We'll be using [Local](https://localwp.com/) to create a local WordPress environment on our computer. This means you'll be able to run WordPress without having to worry about web servers or hosting fees! 
 
-Make sure you've downloaded and installed this software, then do the following:
+Make sure you've downloaded and installed this software at [https://localwp.com](https://localwp.com), then do the following:
 1. Click the + button on the bottom-left to create a local website.
 2. Select the "Create a new site" option, then click "Continue".
 3. Enter your website's name. This can be anything you want. Then click "Continue".
@@ -21,8 +24,11 @@ Then enter your username and password. You'll then be redirected to this page. H
 
 ![image](https://user-images.githubusercontent.com/25369857/217040793-ca343257-476c-472c-bc1a-776f4367fe3f.png)
 
+Next to the "Themes" heading, click the "Add New" button:
+
 ![image](https://user-images.githubusercontent.com/25369857/217040985-98d28ab5-6871-4f85-9f29-5042a757408e.png)
 
+Then next to the "Add Themes" heading, click the "Upload Theme" button:
 ![image](https://user-images.githubusercontent.com/25369857/217041157-e68c23f7-bb6a-4f80-987b-5a1c6123cfd1.png)
 
 [**put download of your-wp-theme.zip here**]
