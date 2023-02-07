@@ -44,7 +44,7 @@ WordPress is built using PHP and mySQL, but in recent years it has used React to
 
 All WordPress themes *must* have these two files: `index.php` and `style.css`.
 
-We will need more files than just these two, but they are all included in the theme we just uploaded.
+We will need more files than just these two, but the files we need are in the theme we just uploaded. 
 
 Next up, we'll be looking at the CSS of the theme and how you can customise it.
 
