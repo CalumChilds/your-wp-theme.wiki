@@ -166,15 +166,33 @@ The `wp_nav_menu()` function gets the items in the primary menu.
 Now go into your `footer.php` file and enter this code:
 ```
 <footer>
+<?php dynamic_sidebar('footer'); ?>
 <p>&copy; <?php bloginfo('name'); ?> 2023 All Rights Reserved</p>
 <?php wp_footer(); ?>
 </footer>
 </body>
 </html>
 ```
-The `wp_footer()` function is similar to the `wp_head()` function, except it's for the footer. It should always be placed before the `</body>` tag.
+Here's what the functions in this code are doing:
+* the `**wp_footer()**` function is similar to the `wp_head()` function, except it's for the footer. It should always be placed before the `</body>` tag.
+* the `**bloginfo('name')**` function gets the website's name.
+* the `**dynamic_sidebar('footer')**` function gets the footer widget and displays it here
 
-The `bloginfo('name')` function gets the website's name.
+We just need to register the footer widget we just created in our `functions.php` file, like this:
+```
+register_sidebar(
+array(
+'name' => esc_html__('Footer','your_wp_theme'),
+'id' => 'footer-widgets',
+'description' => esc_html__('Add footer blocks here', 'your_wp_theme'),
+'before_widget' => '<section id="%1$s class="widget %2$s">',
+'after_widget' => '</section>',
+'before_title' => '<h2 class="widget-title">',
+'after_title' => '</h2>',
+)
+);
+```
+Once you've saved that, at the top of your website, click the "Customize" button, which should take you to a screen that looks like this:
 ### The Loop
 If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed on a WordPress website:
 
