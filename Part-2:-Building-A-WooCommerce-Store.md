@@ -63,9 +63,13 @@ add_action('after_setup_theme','your_wp_theme_woocommerce_support');
 Next up, we're going to create some products for our online store. To do this, on the left, go to Products > Add New. You should see a screen like this:
 ![image](https://user-images.githubusercontent.com/25369857/217451786-462a51c1-3f50-4df8-835c-961b688380ec.png)
 
-Fill in the product title and description fields, since we'll be looking at the different ways on how you can customise a product listing. To do this, scroll down to the bottom of the page 
+Fill in the product title and description fields, since we'll be looking at the different ways on how you can customise a product listing. You can also upload image(s) of your product if you want.
+
+If you want to customise your product further, scroll down to the bottom of the page and have a look at the customisation options that are available to you. If you set up a real e-commerce website, you will probably make use of these options.
 ## Setting up payment options
 You won't need to do this for your demo website, but on a real e-Commerce store, you'll need to set up your payment options so customers can pay you when buying your products.
+
+Most online shops use Stripe or PayPal to process their payments, but other payment providers can also be used with WooCommerce, such as their own solution, WooCommerce Payments. It's a good idea to see what fees they charge on each transaction and which one has the features you want before committing to one.
 ## Adding the cart button
 We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, click the Customize button then Menus > My Menu.
 
