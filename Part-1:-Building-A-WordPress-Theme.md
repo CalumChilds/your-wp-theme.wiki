@@ -70,7 +70,7 @@ The above CSS comment has to appear at the top of the theme's `style.css` file. 
 This theme is designed so you can change the colours and fonts it uses easily just by changing a few lines of the CSS code. We're going to do this using CSS variables. We'll define them like this:
 ```
 :root {
-    --font-family: 'Work Sans', sans-serif;
+    --font-family: 'Arial', sans-serif;
     --background-colour: white;
     --main-colour: #111111;
     --paragraph-colour: #111111;
@@ -304,7 +304,9 @@ if ( have_posts() ) : ?>
 <?php get_footer(); ?>
 ```
 ## Customisation
-And that's it, you've built your first WordPress theme! Feel free to change the default colours and font using the CSS variables at the top of `style.css`. If you want to do some more work on your WordPress theme, have a look at the extension tasks below: 
+And that's it, you've built your first WordPress theme! Feel free to change the default colours and font using the CSS variables at the top of `style.css`. You could also replace Work 
+
+If you want to do some more work on your WordPress theme, have a look at the extension tasks below: 
 
 ## Extension 1: Add a sidebar
 Try to add a sidebar to your website. When you've managed to do that, add a search bar and a list of the latest posts to your new sidebar.
