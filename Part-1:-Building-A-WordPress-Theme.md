@@ -283,9 +283,10 @@ Go into the `search.php` file and enter this code:
 
 ```
 <?php get_header(); ?>
-<h1 class="page-title">We found X results for (search query)</h1>
 <?php
-if ( have_posts() ) :
+if ( have_posts() ) : ?>
+<h1 class="page-title">Here's what we found for "<?php the_search_query(); ?>"</h1>
+<?php
     while ( have_posts() ) :
         the_post();
 ?>
@@ -295,6 +296,10 @@ if ( have_posts() ) :
     <a class="button" href="<?php the_permalink(); ?>">Read more...</a>
 </div>
 <?php endwhile; ?>
+<?php else: ?>
+    <h1 class="page-title">We couldn't find anything for "<?php the_search_query(); ?>".</h1>
+    <p class="align-center">Consider changing your query and trying again.</p>
+    <?php get_search_form(); ?> 
 <?php endif; ?>
 <?php get_footer(); ?>
 ```
