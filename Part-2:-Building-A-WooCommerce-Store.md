@@ -67,9 +67,11 @@ Fill in the product title and description fields, since we'll be looking at the 
 ## Setting up payment options
 
 ## Adding the cart button
-We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, click the Customize button then Menus > Primary Menu.
+We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, click the Customize button then Menus > My Menu.
 
-Once you're there, click the "Add New" button, then "Custom".
+Once you're there, click the "Add Items" button. Then click the "Cart" option. If you can't see it, you may need to scroll down.
+
+After that, click the blue "Publish" button.
 ## Extension 1: Add to (or replace) default WooCommerce styling
 
 ## Extension 2: Create a digital product
