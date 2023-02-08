@@ -308,13 +308,9 @@ And that's it, you've built your first WordPress theme! Feel free to change the 
 
 If you want to do some more work on your WordPress theme, have a look at the extension tasks below: 
 
-## Extension 1: Add a sidebar
-Try to add a sidebar to your website. When you've managed to do that, add a search bar and a list of the latest posts to your new sidebar.
-
-*(Hint: One of the steps requires you to add the `get_sidebar()` function in certain places within your code.)*
-## Extension 2: Install some plugins
+## Extension 1: Install some plugins
 There are over 60,000 WordPress plugins that you can install! Have a look and install some plugins that you like the look of (**but don't install anything with WooCommerce in the name just yet, we'll be doing that next!**)
 
 *Note: When you're creating your own WordPress websites, only install and activate plugins that are absolutely necessary. The more plugins you have, the slower your website will be and the more security vulnerabilities there could be in your website.*
-## Extension 3: Try to make your WordPress theme release-ready
+## Extension 2: Try to make your WordPress theme release-ready
 Most WordPress themes that are used on websites are on the [WordPress Theme Directory](https://wordpress.org/themes). Using the [WordPress Theme Developers Handbook](https://developer.wordpress.org/themes/releasing-your-theme/) and other resources, try to make your theme ready to be released into the WordPress Theme Directory.
