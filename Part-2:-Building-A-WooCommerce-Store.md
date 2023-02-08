@@ -72,10 +72,11 @@ We'll also need to add a cart button in our navigation bar so the user can check
 Once you're there, click the "Add Items" button. Then click the "Cart" option. If you can't see it, you may need to scroll down.
 
 After that, click the blue "Publish" button. Now you have your own e-Commerce store!
+## Extension 1: Create a digital product
+Not only can you sell physical products on your store, you can also sell digital downloadable products too!
 
-## Extension 1: Add to (or replace) default WooCommerce styling
+*(Hint: the options that allow you to make your products both digital and downloadable are on the "Add New Product" screen we were on earlier.)*
+## Extension 2: Add to (or replace) default WooCommerce styling
 As you browse around your new e-Commerce website, you'll probably see that the WooCommerce imposes a lot of it's own styles on your website. A lot of them are structural (such as columns) but there are some you probably want to change, such as the colour of the buttons.
 
 You'll need to find the class names for each of the WooCommerce elements you want to change the styling of. (For example, if you wanted to change how the Add to Cart button looks, you'd need to find the class names that button has. (In this case, it's `single_add_to_cart_button`.)
-## Extension 2: Create a digital product
-Not only can you sell physical products on your store, you can also sell digital products too! 
