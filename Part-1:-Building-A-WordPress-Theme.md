@@ -174,9 +174,9 @@ Now go into your `footer.php` file and enter this code:
 </html>
 ```
 Here's what the functions in this code are doing:
-* the `**wp_footer()**` function is similar to the `wp_head()` function, except it's for the footer. It should always be placed before the `</body>` tag.
-* the `**bloginfo('name')**` function gets the website's name.
-* the `**dynamic_sidebar('footer')**` function gets the footer widget and displays it here
+* the **`wp_footer()`** function is similar to the `wp_head()` function, except it's for the footer. It should always be placed before the `</body>` tag.
+* the **`bloginfo('name')`** function gets the website's name.
+* the **`dynamic_sidebar('footer')`** function gets the footer widget and displays it here
 
 We just need to register the footer widget we just created in our `functions.php` file, like this:
 ```
