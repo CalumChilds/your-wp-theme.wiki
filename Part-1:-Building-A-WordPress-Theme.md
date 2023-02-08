@@ -193,6 +193,10 @@ We just need to register the footer widget we just created in our `functions.php
 	);
 ```
 Once you've saved that, at the top of your website, click the "Customize" button, which should take you to a screen that looks like this:
+
+![image](https://user-images.githubusercontent.com/25369857/217448620-40aee7ad-932e-4af7-a6c9-f1043ea3b98e.png)
+
+Click the "Widgets" option and then click the square + button to add a block. There are a wide variety of blocks you can add - pick a few and see what they do!
 ### The Loop
 If you're creating a blog, you'll want all your blog posts to be displayed on the front page of the website. The code that displays each blog post is called **The Loop**. Below is an example of a list of blog posts being displayed on a WordPress website:
 
