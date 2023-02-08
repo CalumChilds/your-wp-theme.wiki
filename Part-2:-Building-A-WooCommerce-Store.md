@@ -60,8 +60,8 @@ function your_wp_theme_woocommerce_support() {
 add_action('after_setup_theme','your_wp_theme_woocommerce_support');
 ```
 ## Creating products
-Next up, we're going to create some products for our online store. To do this, go to Products > Add New. You should see a screen like this:
-[get image of WooCommerce add new product screen here]
+Next up, we're going to create some products for our online store. To do this, on the left, go to Products > Add New. You should see a screen like this:
+![image](https://user-images.githubusercontent.com/25369857/217451786-462a51c1-3f50-4df8-835c-961b688380ec.png)
 
 Fill in the product title and description fields, since we'll be looking at the different ways on how you can customise a product listing. To do this, scroll down to the bottom of the page 
 ## Setting up payment options
@@ -71,7 +71,11 @@ We'll also need to add a cart button in our navigation bar so the user can check
 
 Once you're there, click the "Add Items" button. Then click the "Cart" option. If you can't see it, you may need to scroll down.
 
-After that, click the blue "Publish" button.
-## Extension 1: Add to (or replace) default WooCommerce styling
+After that, click the blue "Publish" button. Now you have your own e-Commerce store!
 
+## Extension 1: Add to (or replace) default WooCommerce styling
+As you browse around your new e-Commerce website, you'll probably see that the WooCommerce imposes a lot of it's own styles on your website. A lot of them are structural (such as columns) but there are some you probably want to change, such as the colour of the buttons.
+
+You'll need to find the class names for each of the WooCommerce elements you want to change the styling of. (For example, if you wanted to change how the Add to Cart button looks, you'd need to find the class names that button has. (In this case, it's `single_add_to_cart_button`.)
 ## Extension 2: Create a digital product
+Not only can you sell physical products on your store, you can also sell digital products too! 
