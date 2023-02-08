@@ -277,7 +277,7 @@ On some websites, for whatever reason, you want a custom home page rather than a
 ![image](https://user-images.githubusercontent.com/25369857/216607254-4d308d40-e56e-4022-9eb5-f1993ba40d0a.png)
 
 ## Search Results
-For our search results page, we'll use the same code as we did for `index.php`. The only difference will be that we'll display "We found X results for (search query)" as a heading at the top of the page.
+For our search results page, we'll use the same code as we did for `index.php`. The only difference will be that we'll display "Here's what we found for (search query)" if we find any results and "We couldn't find anything for (search query)" if we didn't.
 
 Go into the `search.php` file and enter this code:
 
