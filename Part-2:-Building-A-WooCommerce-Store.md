@@ -51,18 +51,13 @@ When you're on the next screen, click the blue "Continue with my active theme" b
 And, that's it! You've now completed the setup process for your WooCommerce store. The next step is to add support in our theme for it.
 ## Adding theme support
 
-Whilst this step isn't required, it's a good idea to declare that your theme supports WooCommerce. Add this code to your `functions.php` file after the `your_wp_theme_setup()` method (but before the `?>` at the bottom of the file:
+We're now going to let WooCommerce know that our theme supports it's functionality. To do this, add the below code to your `functions.php` file after the `your_wp_theme_setup()` method (but before the `?>` at the bottom of the file:
 
 ```
 function your_wp_theme_woocommerce_support() {
 	add_theme_support('woocommerce');
 }
 add_action('after_setup_theme','your_wp_theme_woocommerce_support');
-```
-We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, go to `header.php` and enter the following code after [**enter point where dynamically-created nav bar ends here**]:
-
-```
-
 ```
 ## Creating products
 Next up, we're going to create some products for our online store. To do this, go to Products > Add New. You should see a screen like this:
@@ -71,8 +66,10 @@ Next up, we're going to create some products for our online store. To do this, g
 Fill in the product title and description fields, since we'll be looking at the different ways on how you can customise a product listing. To do this, scroll down to the bottom of the page 
 ## Setting up payment options
 
-## Adding the basket button
+## Adding the cart button
+We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, click the Customize button then Menus > Primary Menu.
 
+Once you're there, click the "Add New" button, then "Custom".
 ## Extension 1: Add to (or replace) default WooCommerce styling
 
 ## Extension 2: Create a digital product
