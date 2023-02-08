@@ -180,17 +180,17 @@ Here's what the functions in this code are doing:
 
 We just need to register the footer widget we just created in our `functions.php` file, like this:
 ```
-register_sidebar(
-array(
-'name' => esc_html__('Footer','your_wp_theme'),
-'id' => 'footer-widgets',
-'description' => esc_html__('Add footer blocks here', 'your_wp_theme'),
-'before_widget' => '<section id="%1$s class="widget %2$s">',
-'after_widget' => '</section>',
-'before_title' => '<h2 class="widget-title">',
-'after_title' => '</h2>',
-)
-);
+	register_sidebar(
+		array(
+			'name' => esc_html__('Footer','your_wp_theme'),
+			'id' => 'footer-widgets',
+			'description' => esc_html__('Add footer blocks here', 'your_wp_theme'),
+			'before_widget' => '<section id="%1$s class="widget %2$s">',
+			'after_widget' => '</section>',
+			'before_title' => '<h2 class="widget-title">',
+			'after_title' => '</h2>',
+		)
+	);
 ```
 Once you've saved that, at the top of your website, click the "Customize" button, which should take you to a screen that looks like this:
 ### The Loop
