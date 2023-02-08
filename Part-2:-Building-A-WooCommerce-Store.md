@@ -65,7 +65,7 @@ Next up, we're going to create some products for our online store. To do this, o
 
 Fill in the product title and description fields, since we'll be looking at the different ways on how you can customise a product listing. To do this, scroll down to the bottom of the page 
 ## Setting up payment options
-
+You won't need to do this for your demo website, but on a real e-Commerce store, you'll need to set up your payment options so customers can pay you when buying your products.
 ## Adding the cart button
 We'll also need to add a cart button in our navigation bar so the user can check the items they have in their cart. To do this, click the Customize button then Menus > My Menu.
 
