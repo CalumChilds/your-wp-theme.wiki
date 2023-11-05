@@ -39,8 +39,16 @@ You should see something that looks like this. Click "Activate" to activate the 
 
 Go to the front page of your website where you should see a blank white screen. **Don't worry about it!** (there's a white screen because there isn't any PHP code in our theme yet!)
 
+To get to your theme's code, click the "Open Site Folder" button, as shown below:
+
+![image](https://github.com/CalumChilds/your-wp-theme/assets/25369857/676e689c-4752-4920-811f-5f2fec5f2300)
+
+Then navigate to the **app/public/wp-content/themes/your-wp-theme** folder.
+
+*Note: If you're using Windows, you can get straight to the folder by clicking the list of folders at the top of your screen then copying the path above (app/public/...). Or you can click through to the directory - up to you!* 
+
 ## The basics of WordPress themes
-WordPress is built using PHP and mySQL, but in recent years it has used React to make the new Gutenberg editor.
+WordPress is built using PHP and mySQL, but in recent years it has used React for the editor used to change posts and pages.
 
 All WordPress themes *must* have these two files: `index.php` and `style.css`.
 
