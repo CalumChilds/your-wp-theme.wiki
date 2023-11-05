@@ -312,7 +312,7 @@ if ( have_posts() ) : ?>
 <?php get_footer(); ?>
 ```
 ## Customisation
-And that's it, you've built your first WordPress theme! Feel free to change the default colours and font using the CSS variables at the top of `style.css`. You could also replace Work 
+And that's it, you've built your first WordPress theme! Feel free to change the default colours and font using the CSS variables at the top of `style.css`. 
 
 If you want to do some more work on your WordPress theme, have a look at the extension tasks below: 
 
