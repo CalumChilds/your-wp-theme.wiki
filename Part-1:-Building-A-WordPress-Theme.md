@@ -186,7 +186,7 @@ Here's what the functions in this code are doing:
 * the **`bloginfo('name')`** function gets the website's name.
 * the **`dynamic_sidebar('footer')`** function gets the footer widget and displays it here
 
-We just need to register the footer widget we just created in our `functions.php` file, like this:
+We just need to register the footer widget we just created in our `functions.php` file within our `your_wp_theme_setup` method, like this:
 ```
 	register_sidebar(
 		array(
