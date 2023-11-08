@@ -1,7 +1,7 @@
 Hello and welcome to the Building a WordPress Theme tutorial! You'll learn how to build a basic WordPress theme from scratch to use on your own blog or website. Let's get started!
 
 ## Getting the starter files
-We're going to upload a blank(ish) WordPress theme to our website in our set up of our local environment. To get the files for this, just go to [https://github.com/CalumChilds/your-wp-theme/archive/refs/heads/main.zip](https://github.com/CalumChilds/your-wp-theme/archive/refs/heads/main.zip). Make sure you rename the zip file to **your-wp-theme.zip**
+We're going to upload a blank(ish) WordPress theme to our website in our set up of our local environment. To get the files for this, just go to [https://github.com/CalumChilds/your-wp-theme/archive/refs/heads/main.zip](https://github.com/CalumChilds/your-wp-theme/archive/refs/heads/main.zip). Don't extract the .zip file, as you'll be uploading it to WordPress later on. Make sure you rename the zip file to **your-wp-theme.zip**.
 
 ## Installation of local environment
 We'll be using [Local](https://localwp.com/) to create a local WordPress environment on our computer. This means you'll be able to run WordPress without having to worry about web servers or hosting fees! 
