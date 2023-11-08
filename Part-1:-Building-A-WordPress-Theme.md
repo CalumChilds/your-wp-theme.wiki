@@ -39,7 +39,7 @@ You should see something that looks like this. Click "Activate" to activate the 
 
 Go to the front page of your website where you should see a blank white screen. **Don't worry about it!** (there's a white screen because there isn't any PHP code in our theme yet!)
 
-To get to your theme's code, click the "Open Site Folder" button, as shown below:
+To get to your theme's code, open Locals and click the "Open Site Folder" button, as shown below:
 
 ![image](https://github.com/CalumChilds/your-wp-theme/assets/25369857/676e689c-4752-4920-811f-5f2fec5f2300)
 
