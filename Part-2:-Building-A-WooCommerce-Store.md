@@ -51,7 +51,7 @@ When you're on the next screen, click the blue "Continue with my active theme" b
 And, that's it! You've now completed the setup process for your WooCommerce store. The next step is to add support in our theme for it.
 ## Adding theme support
 
-We're now going to let WooCommerce know that our theme supports it's functionality. To do this, add the below code to your `functions.php` file after the `your_wp_theme_setup()` method (but before the `?>` at the bottom of the file:
+We're now going to let WooCommerce know that our theme supports it's functionality. To do this, add the below code to your `functions.php` file **after the `your_wp_theme_setup` method** (but before the `?>` at the bottom of the file):
 
 ```
 function your_wp_theme_woocommerce_support() {
